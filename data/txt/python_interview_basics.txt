@@ -1,0 +1,87 @@
+# Basic Python Programming Questions (Interview Practice)
+
+# 1. Reverse a String
+def reverse_string(s: str) -> str:
+    return s[::-1]
+print("Reverse String:", reverse_string("hello"))
+
+
+# 2. Check for Palindrome
+def is_palindrome(s: str) -> bool:
+    return s == s[::-1]
+# example how to call Check for Palindrome function
+print("Palindrome Check:", is_palindrome("madam"))
+print("Palindrome Check:", is_palindrome("hello"))
+
+
+# 3. Factorial (Recursion)
+def factorial(n: int) -> int:
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)
+# example how to call Factorial (Recursion) function
+print("Factorial of 5:", factorial(5))
+
+
+# 4. Fibonacci Series
+def fibonacci(n: int) -> list:
+    seq = [0, 1]
+    for i in range(2, n):
+        seq.append(seq[-1] + seq[-2])
+    return seq[:n]
+# example how to call Fibonacci Series function
+print("Fibonacci(7):", fibonacci(7))
+
+
+# 5. Find the Largest Element in a List
+def find_max(nums: list) -> int:
+    return max(nums)
+# example how to call Find the Largest Element in a List function
+print("Max Element:", find_max([3, 7, 2, 9, 5]))
+
+
+# 6. Remove Duplicates from a List
+def remove_duplicates(nums: list) -> list:
+    return list(set(nums))
+# example how to call Remove Duplicates from a List function
+print("Remove Duplicates:", remove_duplicates([1, 2, 2, 3, 4, 4, 5]))
+
+
+# 7. Count Frequency of Characters in a String
+def char_frequency(s: str) -> dict:
+    freq = {}
+    for ch in s:
+        freq[ch] = freq.get(ch, 0) + 1
+    return freq
+# example how to call char_frequency function
+print("Char Frequency:", char_frequency("programming"))
+
+
+# 8. Check Prime Number
+def is_prime(n: int) -> bool:
+    if n < 2:
+        return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+# example how to call check Prime Number function
+print("Is 7 Prime?:", is_prime(7))
+print("Is 12 Prime?:", is_prime(12))
+
+
+# 9. Anagram Check
+def is_anagram(s1: str, s2: str) -> bool:
+    return sorted(s1) == sorted(s2)
+# example how to call Anagram Check function
+print("Is Anagram?:", is_anagram("listen", "silent"))
+print("Is Anagram?:", is_anagram("hello", "world"))
+
+
+# 10. Find Second Largest Number in List
+def second_largest(nums: list) -> int:
+    unique_nums = list(set(nums))
+    unique_nums.sort()
+    return unique_nums[-2]
+# example how to call Find Second Largest Number in List function
+print("Second Largest:", second_largest([10, 20, 4, 45, 99, 99]))

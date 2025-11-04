@@ -1,0 +1,15 @@
+sentence-transformers>=2.2.2
+torch
+transformers
+scikit-learn
+tqdm
+numpy
+pypdf
+PyMuPDF
+faiss-cpu
+streamlit
+requests
+
+
+# ⚠️ External Dependency (not on PyPI):
+# Ollama must be installed separately from https://ollama.ai
